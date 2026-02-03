@@ -89,6 +89,7 @@ const config: Config = {
         },
         {to: '/blog', label: 'Blog', position: 'left'},
         {to: '/bao-cao-tinh-nang', label: 'Báo cáo Tính Năng', position: 'left'},
+        {type: 'doc', docId: 'rubber-laichau/architecture/menu/menu', label: 'Menu', position: 'left'},
         {
           href: 'https://github.com/facebook/docusaurus',
           label: 'GitHub',
