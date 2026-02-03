@@ -1,0 +1,4 @@
+{
+  "outputDirectory": "html",
+  "buildCommand": "npm run build"
+}
