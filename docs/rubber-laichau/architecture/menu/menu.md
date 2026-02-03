@@ -1,3 +1,7 @@
+---
+sidebar_position: 1
+---
+
 To manage multiple menu types (Admin, Website, Mobile) effectively in Directus, you should move from a single "list of links" to a **Two-Collection Architecture**.
 
 This is exactly how enterprise CMS systems handle multi-channel navigation. It allows you to define a "Menu" container and then attach specific "Items" to it.
@@ -87,5 +91,3 @@ const getMobileMenu = async () => {
 If you launch a new "Partner Portal" next month, you don't need to change your database. You just add a new entry to the `menus` collection called "Partner Portal," add its items, and tell your new portal app to fetch `slug == 'partner_portal'`.
 
 **Would you like me to create the Directus "Permissions" filter for the API so that "Sellers" can only see menu items that they have permission to access?**
-
----
